@@ -1,0 +1,7 @@
+
+numpy==1.19.0
+pandas
+gym
+matplotlib
+opencv-python==4.5.3.56
+pygame
